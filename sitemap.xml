@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://josimarthdias.com.br/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://josimarthdias.com.br/livro</loc>
@@ -15,5 +15,9 @@
   <url>
     <loc>https://josimarthdias.com.br/cancoes</loc>
     <lastmod>2026-10-19</lastmod>
+  </url>
+  <url>
+    <loc>https://josimarthdias.com.br/equipamentos</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
